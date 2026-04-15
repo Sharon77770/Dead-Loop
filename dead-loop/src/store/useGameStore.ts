@@ -172,7 +172,7 @@ function createPlayer(): PlayerState {
 
   return {
     id: "player",
-    name: "IDLE",
+    name: "you",
     jobId: startingJob.id,
     level: 1,
     exp: 0,

@@ -47,11 +47,11 @@ export const ko = {
   },
   screens: {
     title: {
-      description: "폐허가 된 도시를 이동하며 가능한 오래 버티십시오.",
+      description: "시험공부하기 싫어서 만든 장난감~~",
     },
     idle: {
       title: "대기",
-      description: "다음 행동을 준비할 시간입니다.",
+      description: "다음 행동을 대비하세요.",
       hungerWarning: "허기가 몰려옵니다. 곧 먹을 것을 찾아야 합니다.",
       hungerDanger: "기력이 크게 떨어졌습니다. 전투 능력이 약화됩니다.",
       starving: "굶주림이 몸을 갉아먹고 있습니다. 행동할 때마다 위험합니다.",

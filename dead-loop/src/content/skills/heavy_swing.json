@@ -1,0 +1,15 @@
+{
+  "id": "heavy_swing",
+  "name": {
+    "ko": "강타",
+    "en": "Heavy Swing"
+  },
+  "description": {
+    "ko": "무겁게 휘둘러 더 큰 피해를 노립니다.",
+    "en": "A heavier strike that aims for more damage."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 5,
+  "critChance": 0.08
+}

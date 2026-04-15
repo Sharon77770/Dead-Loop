@@ -1,0 +1,17 @@
+{
+  "id": "bandage",
+  "name": {
+    "ko": "붕대",
+    "en": "Bandage"
+  },
+  "description": {
+    "ko": "급한 상처를 막기 위한 낡은 의료 소모품입니다.",
+    "en": "Old medical wraps used to stop bleeding in a pinch."
+  },
+  "category": "consumable",
+  "maxStack": 5,
+  "battleEffect": {
+    "type": "recover",
+    "hp": 7
+  }
+}

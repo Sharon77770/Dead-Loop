@@ -1,0 +1,18 @@
+{
+  "id": "ration",
+  "name": {
+    "ko": "비상 식량",
+    "en": "Ration"
+  },
+  "description": {
+    "ko": "오래 버티기 위해 챙겨 두는 기본 식량입니다.",
+    "en": "Emergency food saved for another rough night."
+  },
+  "category": "consumable",
+  "maxStack": 10,
+  "battleEffect": {
+    "type": "recover",
+    "hp": 4,
+    "hunger": 16
+  }
+}

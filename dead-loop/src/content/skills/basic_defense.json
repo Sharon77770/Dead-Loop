@@ -1,0 +1,14 @@
+{
+  "id": "basic_defense",
+  "name": {
+    "ko": "기본 방어",
+    "en": "Basic Defense"
+  },
+  "description": {
+    "ko": "자세를 낮춰 다음 적 행동의 피해를 줄입니다.",
+    "en": "Brace yourself and reduce damage from the next enemy action."
+  },
+  "type": "buff",
+  "target": "self",
+  "power": 3
+}

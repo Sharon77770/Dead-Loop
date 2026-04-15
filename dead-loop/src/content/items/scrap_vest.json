@@ -1,0 +1,19 @@
+{
+  "id": "scrap_vest",
+  "name": {
+    "ko": "고철 조끼",
+    "en": "Scrap Vest"
+  },
+  "description": {
+    "ko": "움직이기 불편하지만 방어력이 더 높습니다.",
+    "en": "Awkward to wear, but tougher than cloth."
+  },
+  "category": "armor",
+  "maxStack": 1,
+  "equipment": {
+    "slot": "armor",
+    "power": 2,
+    "maxDurability": 8,
+    "durabilityLoss": 1
+  }
+}

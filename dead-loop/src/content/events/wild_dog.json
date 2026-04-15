@@ -1,0 +1,30 @@
+{
+  "id": "wild_dog",
+  "title": {
+    "ko": "굶주린 들개",
+    "en": "Starving Dog"
+  },
+  "description": {
+    "ko": "골목 끝에서 굶주린 들개가 으르렁거리며 다가옵니다.",
+    "en": "A starving dog snarls and advances from the alley."
+  },
+  "type": "combat",
+  "weight": 12,
+  "pool": "combat",
+  "options": [
+    {
+      "id": "stand_your_ground",
+      "label": {
+        "ko": "맞서기",
+        "en": "Stand Your Ground"
+      },
+      "effects": [
+        {
+          "kind": "start_battle",
+          "enemyId": "feral_dog",
+          "logKey": "logs.battleStart"
+        }
+      ]
+    }
+  ]
+}

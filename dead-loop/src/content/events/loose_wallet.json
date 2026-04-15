@@ -1,0 +1,33 @@
+{
+  "id": "loose_wallet",
+  "title": {
+    "ko": "흩어진 현금",
+    "en": "Loose Cash"
+  },
+  "description": {
+    "ko": "무너진 자판기 아래에서 쓸 만한 돈이 조금 보입니다.",
+    "en": "A little usable cash glints beneath a broken vending machine."
+  },
+  "type": "gain_gold",
+  "weight": 16,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "collect_cash",
+      "label": {
+        "ko": "주워 담기",
+        "en": "Pocket It"
+      },
+      "effects": [
+        {
+          "kind": "gain_gold",
+          "amount": {
+            "min": 8,
+            "max": 14
+          },
+          "logKey": "logs.gainGold"
+        }
+      ]
+    }
+  ]
+}

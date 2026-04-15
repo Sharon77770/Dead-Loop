@@ -1,0 +1,30 @@
+{
+  "id": "hostile_survivor",
+  "title": {
+    "ko": "적대적 생존자",
+    "en": "Hostile Survivor"
+  },
+  "description": {
+    "ko": "허름한 무장을 한 생존자가 길을 막고 자원을 내놓으라고 위협합니다.",
+    "en": "A ragged survivor blocks the path and demands your supplies."
+  },
+  "type": "combat",
+  "weight": 10,
+  "pool": "combat",
+  "options": [
+    {
+      "id": "fight_back",
+      "label": {
+        "ko": "반격하기",
+        "en": "Fight Back"
+      },
+      "effects": [
+        {
+          "kind": "start_battle",
+          "enemyId": "hostile_survivor",
+          "logKey": "logs.battleStart"
+        }
+      ]
+    }
+  ]
+}

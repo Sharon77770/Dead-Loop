@@ -1,0 +1,40 @@
+{
+  "id": "scavenger",
+  "name": {
+    "ko": "수집가",
+    "en": "Scavenger"
+  },
+  "description": {
+    "ko": "자원을 찾아내는 데 능숙하지만 방어는 낮습니다.",
+    "en": "A careful scavenger who finds more resources but takes more risks."
+  },
+  "baseStats": {
+    "maxHp": 28,
+    "attack": 5,
+    "defense": 2
+  },
+  "startingGold": 18,
+  "startingSkillIds": ["basic_attack", "basic_defense", "heavy_swing"],
+  "startingInventory": [
+    {
+      "itemId": "scrap",
+      "quantity": 2
+    },
+    {
+      "itemId": "ration",
+      "quantity": 1
+    },
+    {
+      "itemId": "pipe_wrench",
+      "quantity": 1,
+      "durability": 7,
+      "equipped": true
+    },
+    {
+      "itemId": "patched_coat",
+      "quantity": 1,
+      "durability": 10,
+      "equipped": true
+    }
+  ]
+}

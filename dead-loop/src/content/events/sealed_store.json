@@ -1,0 +1,74 @@
+{
+  "id": "sealed_store",
+  "title": {
+    "ko": "잠긴 편의점",
+    "en": "Sealed Convenience Store"
+  },
+  "description": {
+    "ko": "문은 잠겨 있지만 안쪽에는 아직 쓸 만한 물자가 남아 있을 것 같습니다.",
+    "en": "The door is jammed shut, but there may still be supplies inside."
+  },
+  "type": "choice",
+  "weight": 20,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "careful_search",
+      "label": {
+        "ko": "신중하게 살피기",
+        "en": "Search Carefully"
+      },
+      "description": {
+        "ko": "시간은 걸리지만 비교적 안전합니다.",
+        "en": "Takes longer, but it is safer."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 4,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "gain_gold",
+          "amount": {
+            "min": 5,
+            "max": 9
+          },
+          "logKey": "logs.gainGold"
+        }
+      ]
+    },
+    {
+      "id": "force_entry",
+      "label": {
+        "ko": "문을 강제로 열기",
+        "en": "Force the Door"
+      },
+      "description": {
+        "ko": "더 많은 자원을 노리지만 다칠 수 있습니다.",
+        "en": "You may grab more, but you could get hurt."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 6,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "lose_hp",
+          "amount": {
+            "min": 3,
+            "max": 6
+          },
+          "logKey": "logs.loseHp"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "medkit",
+          "amount": 1,
+          "logKey": "logs.findItem"
+        }
+      ]
+    }
+  ]
+}

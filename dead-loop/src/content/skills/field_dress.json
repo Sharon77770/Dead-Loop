@@ -1,0 +1,14 @@
+{
+  "id": "field_dress",
+  "name": {
+    "ko": "응급 처치",
+    "en": "Field Dress"
+  },
+  "description": {
+    "ko": "급하게 상처를 돌봐 HP를 회복합니다.",
+    "en": "Patch yourself up and recover a little HP."
+  },
+  "type": "heal",
+  "target": "self",
+  "power": 7
+}

@@ -1,0 +1,19 @@
+{
+  "id": "patched_coat",
+  "name": {
+    "ko": "기운 코트",
+    "en": "Patched Coat"
+  },
+  "description": {
+    "ko": "두꺼운 천이 약간의 피해를 줄여 줍니다.",
+    "en": "Layers of rough cloth that soften incoming blows."
+  },
+  "category": "armor",
+  "maxStack": 1,
+  "equipment": {
+    "slot": "armor",
+    "power": 1,
+    "maxDurability": 10,
+    "durabilityLoss": 1
+  }
+}

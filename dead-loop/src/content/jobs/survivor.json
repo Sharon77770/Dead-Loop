@@ -1,0 +1,41 @@
+{
+  "id": "survivor",
+  "isDefault": true,
+  "name": {
+    "ko": "생존자",
+    "en": "Survivor"
+  },
+  "description": {
+    "ko": "균형 잡힌 능력치로 폐허를 버텨내는 기본형 생존자입니다.",
+    "en": "A balanced wanderer built to endure the ruins."
+  },
+  "baseStats": {
+    "maxHp": 32,
+    "attack": 6,
+    "defense": 3
+  },
+  "startingGold": 12,
+  "startingSkillIds": ["basic_attack", "basic_defense", "field_dress"],
+  "startingInventory": [
+    {
+      "itemId": "ration",
+      "quantity": 2
+    },
+    {
+      "itemId": "bandage",
+      "quantity": 1
+    },
+    {
+      "itemId": "rusty_knife",
+      "quantity": 1,
+      "durability": 8,
+      "equipped": true
+    },
+    {
+      "itemId": "patched_coat",
+      "quantity": 1,
+      "durability": 10,
+      "equipped": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "falling_glass",
+  "title": {
+    "ko": "쏟아지는 유리 조각",
+    "en": "Falling Glass"
+  },
+  "description": {
+    "ko": "위쪽 간판이 무너지며 유리 파편이 쏟아집니다.",
+    "en": "A broken sign gives way and glass shards rain down."
+  },
+  "type": "lose_hp",
+  "weight": 14,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "shield_yourself",
+      "label": {
+        "ko": "몸을 웅크리기",
+        "en": "Cover Yourself"
+      },
+      "effects": [
+        {
+          "kind": "lose_hp",
+          "amount": {
+            "min": 4,
+            "max": 8
+          },
+          "logKey": "logs.loseHp"
+        }
+      ]
+    }
+  ]
+}

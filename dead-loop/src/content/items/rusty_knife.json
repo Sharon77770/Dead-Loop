@@ -1,0 +1,19 @@
+{
+  "id": "rusty_knife",
+  "name": {
+    "ko": "녹슨 나이프",
+    "en": "Rusty Knife"
+  },
+  "description": {
+    "ko": "간신히 쓸 수 있는 근접 무기입니다.",
+    "en": "A worn blade that still adds a little bite to attacks."
+  },
+  "category": "weapon",
+  "maxStack": 1,
+  "equipment": {
+    "slot": "weapon",
+    "power": 2,
+    "maxDurability": 8,
+    "durabilityLoss": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "quiet_street",
+  "title": {
+    "ko": "고요한 거리",
+    "en": "Quiet Street"
+  },
+  "description": {
+    "ko": "바람만 지나갑니다. 눈에 띄는 움직임은 없습니다.",
+    "en": "Only the wind moves here. Nothing else stirs."
+  },
+  "type": "nothing",
+  "weight": 24,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "keep_walking",
+      "label": {
+        "ko": "계속 이동",
+        "en": "Keep Walking"
+      },
+      "effects": [
+        {
+          "kind": "nothing",
+          "logKey": "logs.nothing"
+        }
+      ]
+    }
+  ]
+}

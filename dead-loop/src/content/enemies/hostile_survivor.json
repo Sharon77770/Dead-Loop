@@ -1,0 +1,28 @@
+{
+  "id": "hostile_survivor",
+  "name": {
+    "ko": "적대적 생존자",
+    "en": "Hostile Survivor"
+  },
+  "description": {
+    "ko": "먹을 것과 자원을 노리는 적대적 생존자입니다.",
+    "en": "A hostile scavenger hunting for food and salvage."
+  },
+  "level": 2,
+  "baseStats": {
+    "maxHp": 24,
+    "attack": 5,
+    "defense": 2
+  },
+  "skillIds": ["rusted_stab", "basic_attack"],
+  "rewards": {
+    "exp": {
+      "min": 10,
+      "max": 14
+    },
+    "gold": {
+      "min": 6,
+      "max": 11
+    }
+  }
+}

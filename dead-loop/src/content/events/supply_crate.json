@@ -1,0 +1,34 @@
+{
+  "id": "supply_crate",
+  "title": {
+    "ko": "버려진 보급 상자",
+    "en": "Abandoned Supply Crate"
+  },
+  "description": {
+    "ko": "부서진 정류장 옆에 작은 보급 상자가 놓여 있습니다.",
+    "en": "A small supply crate sits beside a ruined bus stop."
+  },
+  "type": "find_item",
+  "weight": 18,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "search_crate",
+      "label": {
+        "ko": "상자 조사",
+        "en": "Search the Crate"
+      },
+      "effects": [
+        {
+          "kind": "gain_item",
+          "itemId": "ration",
+          "amount": {
+            "min": 1,
+            "max": 2
+          },
+          "logKey": "logs.findItem"
+        }
+      ]
+    }
+  ]
+}

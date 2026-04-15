@@ -1,0 +1,15 @@
+{
+  "id": "basic_attack",
+  "name": {
+    "ko": "기본 공격",
+    "en": "Basic Attack"
+  },
+  "description": {
+    "ko": "가장 기본적인 공격입니다.",
+    "en": "A reliable, straightforward attack."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 4,
+  "critChance": 0.1
+}

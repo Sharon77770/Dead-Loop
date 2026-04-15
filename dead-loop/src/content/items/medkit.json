@@ -1,0 +1,17 @@
+{
+  "id": "medkit",
+  "name": {
+    "ko": "응급 키트",
+    "en": "Medkit"
+  },
+  "description": {
+    "ko": "전투 중에도 사용할 수 있는 고급 회복 아이템입니다.",
+    "en": "A powerful healing item that can be used in battle."
+  },
+  "category": "consumable",
+  "maxStack": 3,
+  "battleEffect": {
+    "type": "recover",
+    "hp": 12
+  }
+}

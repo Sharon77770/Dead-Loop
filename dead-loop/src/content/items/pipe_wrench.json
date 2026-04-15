@@ -1,0 +1,19 @@
+{
+  "id": "pipe_wrench",
+  "name": {
+    "ko": "파이프 렌치",
+    "en": "Pipe Wrench"
+  },
+  "description": {
+    "ko": "무겁지만 강한 일회용 무기처럼 쓰이는 공구입니다.",
+    "en": "A heavy improvised weapon with solid striking power."
+  },
+  "category": "weapon",
+  "maxStack": 1,
+  "equipment": {
+    "slot": "weapon",
+    "power": 3,
+    "maxDurability": 7,
+    "durabilityLoss": 1
+  }
+}

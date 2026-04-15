@@ -1,0 +1,28 @@
+{
+  "id": "feral_dog",
+  "name": {
+    "ko": "야생 들개",
+    "en": "Feral Dog"
+  },
+  "description": {
+    "ko": "굶주린 들개가 낮은 자세로 으르렁댑니다.",
+    "en": "A starving dog lowers itself and growls."
+  },
+  "level": 1,
+  "baseStats": {
+    "maxHp": 18,
+    "attack": 4,
+    "defense": 1
+  },
+  "skillIds": ["bite"],
+  "rewards": {
+    "exp": {
+      "min": 6,
+      "max": 9
+    },
+    "gold": {
+      "min": 2,
+      "max": 5
+    }
+  }
+}

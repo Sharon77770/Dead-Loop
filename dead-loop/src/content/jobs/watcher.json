@@ -1,0 +1,40 @@
+{
+  "id": "watcher",
+  "name": {
+    "ko": "감시자",
+    "en": "Watcher"
+  },
+  "description": {
+    "ko": "조심스럽게 움직이며 버티는 데 특화된 생존자입니다.",
+    "en": "A patient drifter with stronger defenses and a slower pace."
+  },
+  "baseStats": {
+    "maxHp": 34,
+    "attack": 5,
+    "defense": 4
+  },
+  "startingGold": 10,
+  "startingSkillIds": ["basic_attack", "basic_defense", "field_dress"],
+  "startingInventory": [
+    {
+      "itemId": "bandage",
+      "quantity": 1
+    },
+    {
+      "itemId": "ration",
+      "quantity": 1
+    },
+    {
+      "itemId": "rusty_knife",
+      "quantity": 1,
+      "durability": 8,
+      "equipped": true
+    },
+    {
+      "itemId": "scrap_vest",
+      "quantity": 1,
+      "durability": 8,
+      "equipped": true
+    }
+  ]
+}

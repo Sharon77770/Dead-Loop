@@ -1,0 +1,15 @@
+{
+  "id": "rusted_stab",
+  "name": {
+    "ko": "녹슨 찌르기",
+    "en": "Rusted Stab"
+  },
+  "description": {
+    "ko": "적대적 생존자의 급한 공격입니다.",
+    "en": "A hurried stab from a hostile survivor."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 4,
+  "critChance": 0.07
+}

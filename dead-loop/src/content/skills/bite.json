@@ -1,0 +1,15 @@
+{
+  "id": "bite",
+  "name": {
+    "ko": "물어뜯기",
+    "en": "Bite"
+  },
+  "description": {
+    "ko": "야생 짐승의 거친 공격입니다.",
+    "en": "A savage attack from a desperate beast."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 3,
+  "critChance": 0.05
+}

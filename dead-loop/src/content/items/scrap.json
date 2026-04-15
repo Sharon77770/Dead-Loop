@@ -1,0 +1,13 @@
+{
+  "id": "scrap",
+  "name": {
+    "ko": "고철 조각",
+    "en": "Scrap"
+  },
+  "description": {
+    "ko": "교환이나 제작 재료로 쓰일 수 있는 금속 조각입니다.",
+    "en": "Loose metal bits that may become useful later."
+  },
+  "category": "resource",
+  "maxStack": 99
+}

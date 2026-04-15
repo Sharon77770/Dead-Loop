@@ -1,0 +1,71 @@
+{
+  "id": "rain_collector",
+  "title": {
+    "ko": "빗물 저장 탱크",
+    "en": "Rain Collector"
+  },
+  "description": {
+    "ko": "옥상 모서리에 빗물을 모아 둔 임시 저장 탱크가 아직 비교적 깨끗한 상태로 남아 있습니다.",
+    "en": "A rooftop rain collector still holds a surprising amount of relatively clean water."
+  },
+  "type": "choice",
+  "weight": 12,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "drink_deep",
+      "label": {
+        "ko": "실컷 마시기",
+        "en": "Drink Deeply"
+      },
+      "description": {
+        "ko": "허기를 달래고 몸 상태를 조금 끌어올립니다.",
+        "en": "Ease your hunger and recover a little strength."
+      },
+      "effects": [
+        {
+          "kind": "gain_hunger",
+          "amount": {
+            "min": 10,
+            "max": 16
+          },
+          "logKey": "logs.hungerRestore"
+        },
+        {
+          "kind": "restore_hp",
+          "amount": {
+            "min": 1,
+            "max": 3
+          },
+          "logKey": "logs.rest"
+        }
+      ]
+    },
+    {
+      "id": "wash_up",
+      "label": {
+        "ko": "상처 씻어내기",
+        "en": "Clean Your Wounds"
+      },
+      "description": {
+        "ko": "상처를 정리하지만 시간과 기력을 씁니다.",
+        "en": "Use the water to clean yourself up, at the cost of time and energy."
+      },
+      "effects": [
+        {
+          "kind": "restore_hp",
+          "amount": {
+            "min": 4,
+            "max": 6
+          },
+          "logKey": "logs.rest"
+        },
+        {
+          "kind": "lose_hunger",
+          "amount": 3,
+          "logKey": "logs.hungerLoss"
+        }
+      ]
+    }
+  ]
+}

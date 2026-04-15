@@ -1,0 +1,70 @@
+{
+  "id": "flooded_apartment",
+  "title": {
+    "ko": "침수된 아파트",
+    "en": "Flooded Apartment"
+  },
+  "description": {
+    "ko": "낮은 층이 물에 잠긴 아파트 안쪽에 아직 건질 수 있는 생활 물자가 떠다닙니다.",
+    "en": "The lower floor of an apartment is flooded, but a few usable supplies still drift inside."
+  },
+  "type": "choice",
+  "weight": 10,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "wade_inside",
+      "label": {
+        "ko": "물속으로 들어가기",
+        "en": "Wade Inside"
+      },
+      "description": {
+        "ko": "체력을 쓰지만 식량을 챙길 수 있습니다.",
+        "en": "Spend energy crossing the water to reach preserved food."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 5,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "ration",
+          "amount": {
+            "min": 1,
+            "max": 2
+          },
+          "logKey": "logs.findItem"
+        }
+      ]
+    },
+    {
+      "id": "take_upper_stairs",
+      "label": {
+        "ko": "윗층 계단 오르기",
+        "en": "Climb the Upper Stairs"
+      },
+      "description": {
+        "ko": "무너진 난간을 넘어가며 응급 물자를 찾습니다.",
+        "en": "Climb past broken railings to look for lighter medical supplies."
+      },
+      "effects": [
+        {
+          "kind": "lose_hp",
+          "amount": {
+            "min": 2,
+            "max": 4
+          },
+          "logKey": "logs.loseHp"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "bandage",
+          "amount": 1,
+          "logKey": "logs.findItem"
+        }
+      ]
+    }
+  ]
+}

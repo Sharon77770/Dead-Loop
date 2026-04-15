@@ -1,0 +1,67 @@
+{
+  "id": "maintenance_hatch",
+  "title": {
+    "ko": "열린 정비 해치",
+    "en": "Open Maintenance Hatch"
+  },
+  "description": {
+    "ko": "보도 아래 정비 해치가 열려 있고, 안쪽에 공구와 금속 부품이 보입니다.",
+    "en": "A maintenance hatch gapes open beneath the street, revealing tools and loose metal parts."
+  },
+  "type": "choice",
+  "weight": 10,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "strip_wiring",
+      "label": {
+        "ko": "배선 뜯어내기",
+        "en": "Strip the Wiring"
+      },
+      "description": {
+        "ko": "허기를 감수하고 고철을 긁어모읍니다.",
+        "en": "Spend time and effort pulling out useful scrap."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 4,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "scrap",
+          "amount": {
+            "min": 2,
+            "max": 4
+          },
+          "logKey": "logs.findItem"
+        }
+      ]
+    },
+    {
+      "id": "grab_tool",
+      "label": {
+        "ko": "눈에 띄는 공구 챙기기",
+        "en": "Grab the Tool"
+      },
+      "description": {
+        "ko": "날카로운 금속을 헤치고 무기를 건져냅니다.",
+        "en": "Reach past jagged metal to pull out the sturdiest tool."
+      },
+      "effects": [
+        {
+          "kind": "lose_hp",
+          "amount": 2,
+          "logKey": "logs.loseHp"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "pipe_wrench",
+          "amount": 1,
+          "logKey": "logs.findItem"
+        }
+      ]
+    }
+  ]
+}

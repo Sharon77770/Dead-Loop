@@ -1,0 +1,52 @@
+{
+  "id": "kennel_break",
+  "title": {
+    "ko": "터진 애견샵 철창",
+    "en": "Broken Kennel"
+  },
+  "description": {
+    "ko": "무너진 애견샵 앞에서 끊어진 사슬을 끌며 들개가 당신을 노려봅니다.",
+    "en": "Outside a ruined pet shop, a feral dog drags a snapped chain and fixes its eyes on you."
+  },
+  "type": "choice",
+  "weight": 8,
+  "pool": "combat",
+  "options": [
+    {
+      "id": "stand_firm",
+      "label": {
+        "ko": "정면으로 맞서기",
+        "en": "Stand Firm"
+      },
+      "description": {
+        "ko": "도망치지 않고 놈을 처리합니다.",
+        "en": "Do not retreat. End the threat now."
+      },
+      "effects": [
+        {
+          "kind": "start_battle",
+          "enemyId": "rabid_hound",
+          "logKey": "logs.battleStart"
+        }
+      ]
+    },
+    {
+      "id": "back_away",
+      "label": {
+        "ko": "천천히 물러나기",
+        "en": "Back Away Slowly"
+      },
+      "description": {
+        "ko": "시간과 기력을 쓰지만 싸움은 피합니다.",
+        "en": "Spend time and energy to avoid the fight."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 4,
+          "logKey": "logs.hungerLoss"
+        }
+      ]
+    }
+  ]
+}

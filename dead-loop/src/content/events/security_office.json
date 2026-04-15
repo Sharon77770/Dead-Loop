@@ -1,0 +1,61 @@
+{
+  "id": "security_office",
+  "title": {
+    "ko": "버려진 경비실",
+    "en": "Abandoned Security Office"
+  },
+  "description": {
+    "ko": "출입구 옆 경비실 안에 방탄조끼 비슷한 장비와 뒤엉킨 책상이 남아 있습니다.",
+    "en": "A security booth beside the entrance still contains a rough vest and a desk full of odds and ends."
+  },
+  "type": "choice",
+  "weight": 9,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "take_vest",
+      "label": {
+        "ko": "조끼 챙기기",
+        "en": "Take the Vest"
+      },
+      "description": {
+        "ko": "무거운 장비를 들고 나오는 데 기력이 듭니다.",
+        "en": "It takes effort to haul the gear out with you."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 4,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "reinforced_jacket",
+          "amount": 1,
+          "logKey": "logs.findItem"
+        }
+      ]
+    },
+    {
+      "id": "search_desk",
+      "label": {
+        "ko": "책상 뒤지기",
+        "en": "Search the Desk"
+      },
+      "description": {
+        "ko": "현금이나 쓸 만한 잡동사니를 챙깁니다.",
+        "en": "Look for cash and anything small enough to grab quickly."
+      },
+      "effects": [
+        {
+          "kind": "gain_gold",
+          "amount": {
+            "min": 5,
+            "max": 9
+          },
+          "logKey": "logs.gainGold"
+        }
+      ]
+    }
+  ]
+}

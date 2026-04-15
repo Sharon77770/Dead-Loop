@@ -1,0 +1,69 @@
+{
+  "id": "cold_campfire",
+  "title": {
+    "ko": "식어 가는 모닥불",
+    "en": "Cooling Campfire"
+  },
+  "description": {
+    "ko": "누군가 막 떠난 듯한 작은 야영 흔적이 남아 있습니다.",
+    "en": "A small camp looks recently abandoned, with faint warmth still clinging to it."
+  },
+  "type": "choice",
+  "weight": 9,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "catch_breath",
+      "label": {
+        "ko": "잠시 숨 돌리기",
+        "en": "Catch Your Breath"
+      },
+      "description": {
+        "ko": "불가에 몸을 녹이며 상처를 정리합니다.",
+        "en": "Warm yourself and gather your strength for a moment."
+      },
+      "effects": [
+        {
+          "kind": "restore_hp",
+          "amount": {
+            "min": 3,
+            "max": 5
+          },
+          "logKey": "logs.rest"
+        },
+        {
+          "kind": "lose_hunger",
+          "amount": 2,
+          "logKey": "logs.hungerLoss"
+        }
+      ]
+    },
+    {
+      "id": "search_bedrolls",
+      "label": {
+        "ko": "침낭 주변 뒤지기",
+        "en": "Search the Bedrolls"
+      },
+      "description": {
+        "ko": "서둘러 흔적을 뒤져 남은 것을 챙깁니다.",
+        "en": "Quickly rummage through the leftovers before moving on."
+      },
+      "effects": [
+        {
+          "kind": "gain_item",
+          "itemId": "energy_bar",
+          "amount": 1,
+          "logKey": "logs.findItem"
+        },
+        {
+          "kind": "gain_gold",
+          "amount": {
+            "min": 3,
+            "max": 6
+          },
+          "logKey": "logs.gainGold"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "tool_shed",
+  "title": {
+    "ko": "잠긴 공구 창고",
+    "en": "Locked Tool Shed"
+  },
+  "description": {
+    "ko": "작은 창고 문은 비틀려 있지만 안쪽에 아직 쓸 만한 공구가 남아 있습니다.",
+    "en": "The door of a small shed hangs crooked, and a few usable tools still remain inside."
+  },
+  "type": "choice",
+  "weight": 8,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "pry_open",
+      "label": {
+        "ko": "문을 벌리기",
+        "en": "Pry It Open"
+      },
+      "description": {
+        "ko": "시간은 들지만 무기를 챙길 수 있습니다.",
+        "en": "Spend extra effort to pull a weapon free."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 4,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "crowbar",
+          "amount": 1,
+          "logKey": "logs.findItem"
+        }
+      ]
+    },
+    {
+      "id": "search_outside",
+      "label": {
+        "ko": "주변 자재 줍기",
+        "en": "Search Outside"
+      },
+      "description": {
+        "ko": "문을 뜯지 않고 주변의 금속 조각만 챙깁니다.",
+        "en": "Skip the door and gather the loose metal around the shed instead."
+      },
+      "effects": [
+        {
+          "kind": "gain_item",
+          "itemId": "scrap",
+          "amount": {
+            "min": 1,
+            "max": 3
+          },
+          "logKey": "logs.findItem"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "rooftop_garden",
+  "title": {
+    "ko": "방치된 옥상 텃밭",
+    "en": "Abandoned Rooftop Garden"
+  },
+  "description": {
+    "ko": "메마른 화분 사이로 아직 먹을 수 있는 잎채소와 작은 저장 상자가 보입니다.",
+    "en": "Among dry planters, a few edible greens and a small storage box have survived."
+  },
+  "type": "choice",
+  "weight": 11,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "eat_greens",
+      "label": {
+        "ko": "남은 채소 먹기",
+        "en": "Eat the Greens"
+      },
+      "description": {
+        "ko": "바로 허기를 달랩니다.",
+        "en": "Use what you can right away to calm your hunger."
+      },
+      "effects": [
+        {
+          "kind": "gain_hunger",
+          "amount": {
+            "min": 12,
+            "max": 18
+          },
+          "logKey": "logs.hungerRestore"
+        }
+      ]
+    },
+    {
+      "id": "check_storage_box",
+      "label": {
+        "ko": "저장 상자 확인",
+        "en": "Check the Storage Box"
+      },
+      "description": {
+        "ko": "조금 더 뒤져서 챙겨 갈 식량을 찾습니다.",
+        "en": "Search a bit longer for something you can carry away."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 3,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "gain_item",
+          "itemId": "canned_stew",
+          "amount": 1,
+          "logKey": "logs.findItem"
+        }
+      ]
+    }
+  ]
+}

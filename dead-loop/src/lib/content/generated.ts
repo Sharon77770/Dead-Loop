@@ -36,16 +36,28 @@ import items_shiv from "../../content/items/shiv.json";
 
 export const itemContentEntries = [items_bandage, items_canned_stew, items_crowbar, items_energy_bar, items_medkit, items_painkillers, items_patched_coat, items_pipe_wrench, items_ration, items_reinforced_jacket, items_rusty_knife, items_scrap_vest, items_scrap, items_shiv] as const;
 
+import events_barricade_toll from "../../content/events/barricade_toll.json";
 import events_burned_cafe from "../../content/events/burned_cafe.json";
+import events_cold_campfire from "../../content/events/cold_campfire.json";
+import events_collapsed_locker from "../../content/events/collapsed_locker.json";
 import events_falling_glass from "../../content/events/falling_glass.json";
+import events_first_aid_station from "../../content/events/first_aid_station.json";
+import events_flooded_apartment from "../../content/events/flooded_apartment.json";
 import events_hostile_survivor from "../../content/events/hostile_survivor.json";
+import events_kennel_break from "../../content/events/kennel_break.json";
 import events_loose_wallet from "../../content/events/loose_wallet.json";
+import events_maintenance_hatch from "../../content/events/maintenance_hatch.json";
 import events_quiet_street from "../../content/events/quiet_street.json";
+import events_rain_collector from "../../content/events/rain_collector.json";
+import events_rooftop_garden from "../../content/events/rooftop_garden.json";
 import events_sealed_store from "../../content/events/sealed_store.json";
+import events_security_office from "../../content/events/security_office.json";
+import events_smoke_signal from "../../content/events/smoke_signal.json";
 import events_supply_crate from "../../content/events/supply_crate.json";
+import events_tool_shed from "../../content/events/tool_shed.json";
 import events_wild_dog from "../../content/events/wild_dog.json";
 
-export const eventContentEntries = [events_burned_cafe, events_falling_glass, events_hostile_survivor, events_loose_wallet, events_quiet_street, events_sealed_store, events_supply_crate, events_wild_dog] as const;
+export const eventContentEntries = [events_barricade_toll, events_burned_cafe, events_cold_campfire, events_collapsed_locker, events_falling_glass, events_first_aid_station, events_flooded_apartment, events_hostile_survivor, events_kennel_break, events_loose_wallet, events_maintenance_hatch, events_quiet_street, events_rain_collector, events_rooftop_garden, events_sealed_store, events_security_office, events_smoke_signal, events_supply_crate, events_tool_shed, events_wild_dog] as const;
 
 import skills_basic_attack from "../../content/skills/basic_attack.json";
 import skills_basic_defense from "../../content/skills/basic_defense.json";

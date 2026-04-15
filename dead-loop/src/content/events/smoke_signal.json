@@ -1,0 +1,56 @@
+{
+  "id": "smoke_signal",
+  "title": {
+    "ko": "수상한 연기 신호",
+    "en": "Suspicious Smoke Signal"
+  },
+  "description": {
+    "ko": "멀리서 피어오르는 연기가 구조 신호인지 함정인지 알 수 없습니다.",
+    "en": "A thin column of smoke rises in the distance. It could be help, or a trap."
+  },
+  "type": "choice",
+  "weight": 8,
+  "pool": "combat",
+  "options": [
+    {
+      "id": "investigate",
+      "label": {
+        "ko": "가까이 가보기",
+        "en": "Investigate"
+      },
+      "description": {
+        "ko": "확인하러 가는 동안 체력을 조금 소모합니다.",
+        "en": "Spend extra effort closing the distance to see who is there."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 3,
+          "logKey": "logs.hungerLoss"
+        },
+        {
+          "kind": "start_battle",
+          "enemyId": "raider_scout",
+          "logKey": "logs.battleStart"
+        }
+      ]
+    },
+    {
+      "id": "stay_hidden",
+      "label": {
+        "ko": "숨은 채 지나가기",
+        "en": "Stay Hidden"
+      },
+      "description": {
+        "ko": "확인하지 않고 조용히 다른 길로 빠집니다.",
+        "en": "Do not check it. Slip away before anyone notices."
+      },
+      "effects": [
+        {
+          "kind": "nothing",
+          "logKey": "logs.nothing"
+        }
+      ]
+    }
+  ]
+}

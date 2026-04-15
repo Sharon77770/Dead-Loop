@@ -1,0 +1,62 @@
+{
+  "id": "collapsed_locker",
+  "title": {
+    "ko": "무너진 사물함",
+    "en": "Collapsed Locker"
+  },
+  "description": {
+    "ko": "철제 사물함 하나가 반쯤 찌그러진 채 귀중품을 숨기고 있습니다.",
+    "en": "A crushed steel locker still seems to be hiding something valuable inside."
+  },
+  "type": "choice",
+  "weight": 10,
+  "pool": "safe",
+  "options": [
+    {
+      "id": "reach_inside",
+      "label": {
+        "ko": "틈으로 손 넣기",
+        "en": "Reach Inside"
+      },
+      "description": {
+        "ko": "다칠 수 있지만 안쪽 물건을 건질 수 있습니다.",
+        "en": "You might get cut, but there could still be something worth taking."
+      },
+      "effects": [
+        {
+          "kind": "lose_hp",
+          "amount": {
+            "min": 2,
+            "max": 5
+          },
+          "logKey": "logs.loseHp"
+        },
+        {
+          "kind": "gain_gold",
+          "amount": {
+            "min": 7,
+            "max": 12
+          },
+          "logKey": "logs.gainGold"
+        }
+      ]
+    },
+    {
+      "id": "leave_it",
+      "label": {
+        "ko": "그냥 지나치기",
+        "en": "Leave It"
+      },
+      "description": {
+        "ko": "쓸데없는 상처는 피합니다.",
+        "en": "Skip the risk and keep moving."
+      },
+      "effects": [
+        {
+          "kind": "nothing",
+          "logKey": "logs.nothing"
+        }
+      ]
+    }
+  ]
+}

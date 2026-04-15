@@ -1,0 +1,52 @@
+{
+  "id": "barricade_toll",
+  "title": {
+    "ko": "바리케이드 통행세",
+    "en": "Barricade Toll"
+  },
+  "description": {
+    "ko": "임시 바리케이드 뒤의 생존자가 지나가려면 값을 치르라고 소리칩니다.",
+    "en": "A survivor behind a makeshift barricade shouts that passage will cost you."
+  },
+  "type": "choice",
+  "weight": 9,
+  "pool": "combat",
+  "options": [
+    {
+      "id": "force_through",
+      "label": {
+        "ko": "억지로 돌파하기",
+        "en": "Force Through"
+      },
+      "description": {
+        "ko": "위협에 굴하지 않고 길을 엽니다.",
+        "en": "Refuse the threat and break the standoff."
+      },
+      "effects": [
+        {
+          "kind": "start_battle",
+          "enemyId": "junkyard_brute",
+          "logKey": "logs.battleStart"
+        }
+      ]
+    },
+    {
+      "id": "take_detour",
+      "label": {
+        "ko": "멀리 돌아가기",
+        "en": "Take a Detour"
+      },
+      "description": {
+        "ko": "싸움은 피하지만 더 오래 걷게 됩니다.",
+        "en": "Avoid the fight, but spend more energy on the longer route."
+      },
+      "effects": [
+        {
+          "kind": "lose_hunger",
+          "amount": 6,
+          "logKey": "logs.hungerLoss"
+        }
+      ]
+    }
+  ]
+}

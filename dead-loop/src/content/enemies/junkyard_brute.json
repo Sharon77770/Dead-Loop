@@ -1,0 +1,28 @@
+{
+  "id": "junkyard_brute",
+  "name": {
+    "ko": "고철장 깡패",
+    "en": "Junkyard Brute"
+  },
+  "description": {
+    "ko": "묵직한 둔기를 휘두르며 자원을 빼앗는 거친 약탈자입니다.",
+    "en": "A brutal raider who swings heavy scrap-metal weapons to take what he wants."
+  },
+  "level": 3,
+  "baseStats": {
+    "maxHp": 30,
+    "attack": 7,
+    "defense": 3
+  },
+  "skillIds": ["club_smash", "basic_attack"],
+  "rewards": {
+    "exp": {
+      "min": 14,
+      "max": 18
+    },
+    "gold": {
+      "min": 10,
+      "max": 14
+    }
+  }
+}

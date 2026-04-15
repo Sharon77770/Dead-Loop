@@ -1,0 +1,40 @@
+{
+  "id": "breaker",
+  "name": {
+    "ko": "돌파자",
+    "en": "Breaker"
+  },
+  "description": {
+    "ko": "강한 일격과 체력으로 길을 억지로 여는 전투형 생존자입니다.",
+    "en": "A combat-heavy survivor who forces a path forward with raw strength."
+  },
+  "baseStats": {
+    "maxHp": 36,
+    "attack": 7,
+    "defense": 2
+  },
+  "startingGold": 8,
+  "startingSkillIds": ["basic_attack", "basic_defense", "brutal_chop"],
+  "startingInventory": [
+    {
+      "itemId": "canned_stew",
+      "quantity": 1
+    },
+    {
+      "itemId": "ration",
+      "quantity": 1
+    },
+    {
+      "itemId": "crowbar",
+      "quantity": 1,
+      "durability": 9,
+      "equipped": true
+    },
+    {
+      "itemId": "scrap_vest",
+      "quantity": 1,
+      "durability": 8,
+      "equipped": true
+    }
+  ]
+}

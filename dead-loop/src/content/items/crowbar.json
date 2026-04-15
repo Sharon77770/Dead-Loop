@@ -1,0 +1,19 @@
+{
+  "id": "crowbar",
+  "name": {
+    "ko": "크로우바",
+    "en": "Crowbar"
+  },
+  "description": {
+    "ko": "문을 뜯어내거나 적을 후려칠 수 있는 무거운 금속 지렛대입니다.",
+    "en": "A heavy metal pry bar equally useful for forcing doors or cracking skulls."
+  },
+  "category": "weapon",
+  "maxStack": 1,
+  "equipment": {
+    "slot": "weapon",
+    "power": 4,
+    "maxDurability": 9,
+    "durabilityLoss": 1
+  }
+}

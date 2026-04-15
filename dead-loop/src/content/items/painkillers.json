@@ -1,0 +1,17 @@
+{
+  "id": "painkillers",
+  "name": {
+    "ko": "진통제",
+    "en": "Painkillers"
+  },
+  "description": {
+    "ko": "고통을 눌러 움직일 힘을 짜내게 해 주는 약입니다.",
+    "en": "Medicine that dulls pain and helps you keep moving."
+  },
+  "category": "consumable",
+  "maxStack": 5,
+  "battleEffect": {
+    "type": "recover",
+    "hp": 8
+  }
+}

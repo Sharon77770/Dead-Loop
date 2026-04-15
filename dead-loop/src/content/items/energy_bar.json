@@ -1,0 +1,17 @@
+{
+  "id": "energy_bar",
+  "name": {
+    "ko": "에너지 바",
+    "en": "Energy Bar"
+  },
+  "description": {
+    "ko": "빨리 먹고 이동하기 좋은 고열량 간식입니다.",
+    "en": "A compact high-calorie snack made for moving fast."
+  },
+  "category": "consumable",
+  "maxStack": 10,
+  "battleEffect": {
+    "type": "recover",
+    "hunger": 10
+  }
+}

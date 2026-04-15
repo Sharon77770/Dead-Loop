@@ -1,0 +1,15 @@
+{
+  "id": "maul",
+  "name": {
+    "ko": "물어뜯기",
+    "en": "Maul"
+  },
+  "description": {
+    "ko": "사납게 달려들어 연속으로 물어뜯는 야수의 공격입니다.",
+    "en": "A savage rush of snapping jaws and tearing bites."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 5,
+  "critChance": 0.12
+}

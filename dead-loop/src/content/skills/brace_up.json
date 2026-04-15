@@ -1,0 +1,14 @@
+{
+  "id": "brace_up",
+  "name": {
+    "ko": "자세 고정",
+    "en": "Brace Up"
+  },
+  "description": {
+    "ko": "몸을 낮추고 충격에 대비해 잠시 방어를 크게 올립니다.",
+    "en": "Lower your center of gravity and sharply raise defense for the next exchange."
+  },
+  "type": "buff",
+  "target": "self",
+  "power": 5
+}

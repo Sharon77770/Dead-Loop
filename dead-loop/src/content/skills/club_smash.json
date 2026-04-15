@@ -1,0 +1,15 @@
+{
+  "id": "club_smash",
+  "name": {
+    "ko": "곤봉 강타",
+    "en": "Club Smash"
+  },
+  "description": {
+    "ko": "거친 둔기로 세게 내려쳐 큰 피해를 노립니다.",
+    "en": "A crude but forceful smash with a blunt weapon."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 6,
+  "critChance": 0.05
+}

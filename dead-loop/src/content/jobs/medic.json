@@ -1,0 +1,44 @@
+{
+  "id": "medic",
+  "name": {
+    "ko": "의무병",
+    "en": "Medic"
+  },
+  "description": {
+    "ko": "회복 수단이 많고 오래 버티지만 직접적인 화력은 낮은 지원형 생존자입니다.",
+    "en": "A support-focused survivor with strong recovery tools but lighter offense."
+  },
+  "baseStats": {
+    "maxHp": 30,
+    "attack": 4,
+    "defense": 3
+  },
+  "startingGold": 14,
+  "startingSkillIds": ["basic_attack", "basic_defense", "quick_patch"],
+  "startingInventory": [
+    {
+      "itemId": "painkillers",
+      "quantity": 1
+    },
+    {
+      "itemId": "bandage",
+      "quantity": 2
+    },
+    {
+      "itemId": "ration",
+      "quantity": 1
+    },
+    {
+      "itemId": "shiv",
+      "quantity": 1,
+      "durability": 6,
+      "equipped": true
+    },
+    {
+      "itemId": "patched_coat",
+      "quantity": 1,
+      "durability": 10,
+      "equipped": true
+    }
+  ]
+}

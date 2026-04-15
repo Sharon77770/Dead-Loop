@@ -1,0 +1,15 @@
+{
+  "id": "lunging_stab",
+  "name": {
+    "ko": "돌진 찌르기",
+    "en": "Lunging Stab"
+  },
+  "description": {
+    "ko": "짧게 파고들며 급소를 노려 찌릅니다.",
+    "en": "A quick forward stab that aims for a vulnerable point."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 4,
+  "critChance": 0.18
+}

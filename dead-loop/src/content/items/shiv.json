@@ -1,0 +1,19 @@
+{
+  "id": "shiv",
+  "name": {
+    "ko": "급조 단검",
+    "en": "Shiv"
+  },
+  "description": {
+    "ko": "작고 날카롭지만 금방 망가지는 급조 무기입니다.",
+    "en": "A small improvised blade that hits fast but does not last long."
+  },
+  "category": "weapon",
+  "maxStack": 1,
+  "equipment": {
+    "slot": "weapon",
+    "power": 2,
+    "maxDurability": 6,
+    "durabilityLoss": 1
+  }
+}

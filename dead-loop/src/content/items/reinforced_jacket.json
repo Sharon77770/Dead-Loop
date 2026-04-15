@@ -1,0 +1,19 @@
+{
+  "id": "reinforced_jacket",
+  "name": {
+    "ko": "보강 재킷",
+    "en": "Reinforced Jacket"
+  },
+  "description": {
+    "ko": "천과 금속판을 덧대 급하게 보강한 보호복입니다.",
+    "en": "A jacket hurriedly reinforced with stitched cloth and metal plates."
+  },
+  "category": "armor",
+  "maxStack": 1,
+  "equipment": {
+    "slot": "armor",
+    "power": 3,
+    "maxDurability": 12,
+    "durabilityLoss": 1
+  }
+}

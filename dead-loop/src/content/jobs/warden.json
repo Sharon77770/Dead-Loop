@@ -1,0 +1,40 @@
+{
+  "id": "warden",
+  "name": {
+    "ko": "파수꾼",
+    "en": "Warden"
+  },
+  "description": {
+    "ko": "방어 자세를 유지하며 버티는 데 특화된 수비형 생존자입니다.",
+    "en": "A defensive survivor who excels at holding ground and weathering attrition."
+  },
+  "baseStats": {
+    "maxHp": 33,
+    "attack": 5,
+    "defense": 4
+  },
+  "startingGold": 10,
+  "startingSkillIds": ["basic_attack", "basic_defense", "brace_up"],
+  "startingInventory": [
+    {
+      "itemId": "bandage",
+      "quantity": 1
+    },
+    {
+      "itemId": "canned_stew",
+      "quantity": 1
+    },
+    {
+      "itemId": "rusty_knife",
+      "quantity": 1,
+      "durability": 8,
+      "equipped": true
+    },
+    {
+      "itemId": "scrap_vest",
+      "quantity": 1,
+      "durability": 8,
+      "equipped": true
+    }
+  ]
+}

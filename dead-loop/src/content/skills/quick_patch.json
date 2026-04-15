@@ -1,0 +1,14 @@
+{
+  "id": "quick_patch",
+  "name": {
+    "ko": "빠른 처치",
+    "en": "Quick Patch"
+  },
+  "description": {
+    "ko": "짧은 틈을 타 빠르게 상처를 감싸 HP를 회복합니다.",
+    "en": "Use a brief opening to patch yourself up and recover HP."
+  },
+  "type": "heal",
+  "target": "self",
+  "power": 6
+}

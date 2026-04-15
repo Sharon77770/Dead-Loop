@@ -1,0 +1,18 @@
+{
+  "id": "canned_stew",
+  "name": {
+    "ko": "통조림 스튜",
+    "en": "Canned Stew"
+  },
+  "description": {
+    "ko": "따뜻하지는 않지만 허기와 체력을 함께 달래 주는 식사입니다.",
+    "en": "Not warm, but filling enough to restore both hunger and strength."
+  },
+  "category": "consumable",
+  "maxStack": 8,
+  "battleEffect": {
+    "type": "recover",
+    "hp": 5,
+    "hunger": 14
+  }
+}

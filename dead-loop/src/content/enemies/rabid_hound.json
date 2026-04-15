@@ -1,0 +1,28 @@
+{
+  "id": "rabid_hound",
+  "name": {
+    "ko": "광견",
+    "en": "Rabid Hound"
+  },
+  "description": {
+    "ko": "굶주림과 분노에 미친 개가 거리의 냄새를 따라 달려듭니다.",
+    "en": "A maddened hound launches itself at anything that smells like weakness."
+  },
+  "level": 2,
+  "baseStats": {
+    "maxHp": 20,
+    "attack": 5,
+    "defense": 1
+  },
+  "skillIds": ["maul", "bite"],
+  "rewards": {
+    "exp": {
+      "min": 9,
+      "max": 13
+    },
+    "gold": {
+      "min": 4,
+      "max": 7
+    }
+  }
+}

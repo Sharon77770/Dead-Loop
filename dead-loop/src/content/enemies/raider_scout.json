@@ -1,0 +1,28 @@
+{
+  "id": "raider_scout",
+  "name": {
+    "ko": "약탈 정찰병",
+    "en": "Raider Scout"
+  },
+  "description": {
+    "ko": "빠른 발과 날카로운 칼로 약한 상대를 노리는 정찰형 약탈자입니다.",
+    "en": "A quick-footed raider who looks for weak targets with a fast knife."
+  },
+  "level": 2,
+  "baseStats": {
+    "maxHp": 22,
+    "attack": 6,
+    "defense": 2
+  },
+  "skillIds": ["lunging_stab", "basic_attack"],
+  "rewards": {
+    "exp": {
+      "min": 12,
+      "max": 16
+    },
+    "gold": {
+      "min": 8,
+      "max": 12
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "brutal_chop",
+  "name": {
+    "ko": "내려찍기",
+    "en": "Brutal Chop"
+  },
+  "description": {
+    "ko": "무게를 실어 크게 후려치는 강력한 근접 공격입니다.",
+    "en": "A heavy downward strike that trades grace for raw force."
+  },
+  "type": "attack",
+  "target": "enemy",
+  "power": 6,
+  "critChance": 0.06
+}
